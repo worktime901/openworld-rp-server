@@ -1,0 +1,16 @@
+{
+  "name": "openworld-rp-server",
+  "version": "0.1.0",
+  "description": "Backend API + deployment assets for the OpenWorld RP Unreal Engine 5 Android game",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/",
+    "check": "node --check src/server.js && node --check src/app.js && node --check src/store.js && node --check src/security.js && node --check src/config.js && node --check src/validation.js && node --check src/errors.js"
+  },
+  "license": "MIT"
+}

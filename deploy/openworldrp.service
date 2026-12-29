@@ -1,0 +1,19 @@
+[Unit]
+Description=OpenWorld RP backend API
+After=network.target
+
+[Service]
+Type=simple
+User=owrp
+WorkingDirectory=/opt/openworld-rp-server
+EnvironmentFile=/opt/openworld-rp-server/.env
+ExecStart=/usr/bin/node src/server.js
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/opt/openworld-rp-server/data
+
+[Install]
+WantedBy=multi-user.target
